@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy</title>
+  <style>
+    :root{
+      --brand:#9d9fea;
+      --brand-2:#9d9fea;
+      --light:#f5f7fb;
+      --card:#c2c4ec;
+      --muted:#11151f;
+      --accent:#0ea5e9;
+      --shadow:0 8px 20px rgba(0,0,0,.08);
+      --radius:14px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      color:#111827;
+      background:#ffffff;
+      line-height:1.5;
+    }
+
+    /* Header / Nav */
+    header{
+      background:var(--brand);
+      color:#fff;
+      position:sticky; top:0; z-index:10;
+      box-shadow:0 2px 8px rgba(0,0,0,.15);
+    }
+    .nav{
+      max-width:1100px; margin:auto;
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 18px;
+    }
+    
+           .logo{ font-weight:700; letter-spacing:.4px }
+    nav ul{ list-style:none; display:flex; gap:26px }
+    nav a{
+      color:#e5e7eb; text-decoration:none; font-size:.95rem;
+      padding:6px 10px; border-radius:8px; transition:.2s;
+    }
+    nav a:hover{ color:#fff; background:rgba(255,255,255,.12) }
+
+
+
+  
+    .hero{
+      background:
+        linear-gradient(rgba(31,43,58,.55), rgba(31,43,58,.55)),
+        url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600&auto=format&fit=crop") center/cover no-repeat;
+      filter: grayscale(18%);
+      color:#fff;
+      text-align:center;
+      padding:72px 16px;
+    }
+    .hero h1{
+      font-size:42px; font-weight:800; letter-spacing:.3px;
+      text-shadow:0 4px 16px rgba(0,0,0,.4);
+    }
+
+    
+    main{ max-width:1100px; margin:22px auto 60px; padding:0 18px }
+    .section-title{
+      text-align:center; margin:18px 0 22px; font-weight:700;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:18px;
+    }
+    @media (max-width:980px){ .grid{ grid-template-columns:repeat(2,1fr) } }
+    @media (max-width:560px){ .grid{ grid-template-columns:1fr } }
+
+    .card{
+      background:var(--card);
+      border:1px solid #e5e7eb;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      transition:transform .15s ease, box-shadow .15s ease;
+    }
+ .card:hover{ transform:translateY(-3px); box-shadow:0 12px 28px rgba(0,0,0,.12) }
+    .card img{
+      width:100%; height:150px; object-fit:cover; display:block;
+    }
+    .card-body{ padding:12px 14px 16px }
+    .card h3{ font-size:1rem; margin-bottom:6px }
+    .price{ color:#ef4444; font-weight:700; font-size:.95rem }
+    .muted{ color:var(--muted); font-size:.85rem }
+
+    
+    footer{
+      margin-top:40px;
+      background:var(--brand-2); color:#cfd6e1;
+      text-align:center; padding:14px 10px;
+      border-top:4px solid #0b1624;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    <div class="nav">
+      <div class="logo">ShopEasy</div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About</a></li>
+         <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <h1>Big Sale Today!</h1>
+  </section>
+
+  
+  <main>
+    <h2 class="section-title">Featured Products</h2>
+
+    <div class="grid">
+      <!-- Product 1 -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop" alt="Smartphone">
+        <div class="card-body">
+          <h3>Smartphone</h3>
+          <div class="muted">Latest model with HD display</div>
+          <div class="price">$299.99</div>
+        </div>
+      </article>
+
+
+      <!-- Product 2 -->
+      <article class="card">
+        <img src=
+        "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3" alt="Wireless Headphones">
+        <div class="card-body">
+          <h3>Watch</h3>
+          <div class="muted">Water proof and high quality</div>
+          <div class="price">$59.99</div>
+     </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop" alt="Sports Shoes">
+        <div class="card-body">
+          <h3>Sports Shoes</h3>
+          <div class="muted">Comfortable & lightweight</div>
+          <div class="price">$79.99</div>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Backpack">
+        <div class="card-body">
+          <h3>scnery picture</h3>
+          <div class="muted">Hand art</div>
+          <div class="price">$49.99</div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 ShopEasy. All rights reserved.
+  </footer>
+
+</body>
+</html>
